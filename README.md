@@ -16,8 +16,9 @@ Built on Arch Linux. You never have to touch a terminal.
 ## What you get
 
 - **A desktop you already know.** Taskbar, Start, search, snapping, Settings, Files and right-click menus, all where you'd expect them.
-- **Windows apps.** Double-click an `.exe` and it opens. Many apps work; games with kernel anti-cheat and some big suites don't.
-- **Real glass.** Pick frosted or liquid glass, ten themes, light or dark, and four taskbar styles.
+- **Windows apps.** Turn them on once in Settings, then double-click an `.exe` and it opens. Many apps work; games with kernel anti-cheat and some big suites don't.
+- **Your look.** Use any picture as your wallpaper and let windows match its colors. Ten themes, light or dark, frosted or liquid glass, and four taskbar styles.
+- **More than one monitor.** Drag them in Settings to match how they sit on your desk.
 - **Games.** Steam is built in, along with NVIDIA, AMD and Intel graphics drivers.
 - **An app store.** Discord, Spotify, VLC and thousands more from Flathub, one click each.
 - **Widgets.** Clock, weather, calendar, music, PC stats and to-dos, right on the desktop.
@@ -26,7 +27,7 @@ Built on Arch Linux. You never have to touch a terminal.
 <table>
 <tr>
 <td width="50%"><img src="docs/start.jpg" alt="The Start menu"></td>
-<td width="50%"><img src="docs/personalize.jpg" alt="Personalization with scenery wallpapers"></td>
+<td width="50%"><img src="docs/personalize.jpg" alt="Personalization in Settings"></td>
 </tr>
 <tr>
 <td width="50%"><img src="docs/store.jpg" alt="The app store"></td>
@@ -66,14 +67,14 @@ It runs straight from the ISO, so you can look around before you install anythin
 3. Pick `Lucid-OS.iso` as the CD and start it.
 
 **On a real PC**
-1. Write the ISO to a USB stick of 8 GB or more with [Rufus](https://rufus.ie) and pick **GPT** and **ISO mode**. This erases the stick.
+1. Write the ISO to a USB stick of 8 GB or more with [Rufus](https://rufus.ie) and pick **GPT** and **ISO mode**. This erases the stick. A faster stick means a faster start.
 2. Turn **Secure Boot** off in your PC's firmware settings.
 3. Start the PC from the stick.
 
 Like it? Open **Install Lucid OS** on the desktop.
 
 > [!WARNING]
-> Installing on a whole disk erases everything on it. Back up first. Lucid OS is a young project that has mostly been tested in virtual machines, so don't make it the only home of anything you can't lose.
+> Installing on a whole disk erases everything on it. Back up first. Lucid OS is a young project that has been tested on virtual machines and one real PC so far, so don't make it the only home of anything you can't lose.
 
 ## Good to know
 

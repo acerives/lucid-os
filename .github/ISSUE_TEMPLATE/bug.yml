@@ -15,6 +15,6 @@ body:
       required: true
   - type: input
     attributes:
-      label: Glass version
+      label: Lucid OS version
       description: It's in Settings, under About
-      placeholder: "12.1"
+      placeholder: "1.0"
