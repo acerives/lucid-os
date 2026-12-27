@@ -1,11 +1,12 @@
 {
-  "version": "12.1",
-  "title": "What's new in Glass 12.1",
+  "version": "1.0",
+  "title": "Welcome to Lucid OS 1.0",
   "notes": [
-    "Eleven scenery wallpapers, from an alpine lake to a planet seen from orbit",
-    "Store apps install much faster",
-    "Desktop widgets, sounds and profile pictures",
-    "Updates arrive right here in Settings, and you can go back to an earlier version if one misbehaves",
-    "Smoother in virtual machines and on PCs without a graphics card"
+    "Glass 12 is now Lucid OS, with a new logo",
+    "Works with two or more monitors. Drag them into place in Settings, Display",
+    "Starts much faster from a USB stick, and the boot menu finds Windows for you",
+    "Use any picture as your wallpaper, and let windows and the taskbar match its colors",
+    "Windows apps have their own page in Settings and stay off until you want them",
+    "Screenshots include the taskbar and wallpaper"
   ]
 }
