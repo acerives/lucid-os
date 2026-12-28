@@ -42,19 +42,17 @@ Built on Arch Linux. You never have to touch a terminal.
 <details>
 <summary><b>By hand, or on Mac and Linux</b></summary>
 
-GitHub only takes files under 2 GB, so the ISO comes in two halves. Download both from the [latest release](https://github.com/acerives/lucid-os/releases/latest) into one folder, then join them:
+GitHub only takes files under 2 GB, so the ISO comes in five pieces. Download them all, plus `Lucid-OS.iso.sha256`, from the [latest release](https://github.com/acerives/lucid-os/releases/latest) into one folder, then join them:
 
 Windows (Command Prompt):
 ```
-copy /b Lucid-OS.iso.001 + Lucid-OS.iso.002 Lucid-OS.iso
+copy /b Lucid-OS.iso.001a + Lucid-OS.iso.001b + Lucid-OS.iso.001c + Lucid-OS.iso.001d + Lucid-OS.iso.002 Lucid-OS.iso
 ```
 Mac and Linux:
 ```
-cat Lucid-OS.iso.001 Lucid-OS.iso.002 > Lucid-OS.iso
+cat Lucid-OS.iso.001a Lucid-OS.iso.001b Lucid-OS.iso.001c Lucid-OS.iso.001d Lucid-OS.iso.002 > Lucid-OS.iso
 sha256sum -c Lucid-OS.iso.sha256
 ```
-7-Zip can do it too: right-click `Lucid-OS.iso.001` and choose **Extract here**.
-
 </details>
 
 ## Try it
